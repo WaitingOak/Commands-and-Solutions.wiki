@@ -1,1 +1,0 @@
-Powershell commands for automation, information checking.
