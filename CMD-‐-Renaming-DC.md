@@ -1,0 +1,1 @@
+https://www.theictguy.co.uk/renaming-a-domain-controller/
