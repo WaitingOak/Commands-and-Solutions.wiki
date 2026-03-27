@@ -1,6 +1,8 @@
-1. Click Windows Start button.
-2. Right-click Windows PowerShell and run as administrator.
-3. Enter: timedate.cpl
+1. Open settings and go to Time and Date
+2. Turn off `Set time automatically`
+3. Click Windows icon at bottom of screen.
+4. Right-click Windows PowerShell and run as administrator.
+5. Enter: timedate.cpl
 > The date and time dialogue opens.
-4. Set the Time Zone.
-5. Click Apply/OK.
+6. Set the Time Zone.
+7. Click Apply/OK.
